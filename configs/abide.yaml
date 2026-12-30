@@ -1,0 +1,20 @@
+name: ABIDE
+roi_count: 116
+fc_file: fc.npy
+metadata_file: metadata.csv
+label_column: label
+id_column: participant_id
+categorical_columns: [site, sex]
+continuous_columns: [age]
+scale_fc_for_rfe: true
+profiles:
+  - name: ABIDE
+    features: 500
+    hidden: 64
+    image_depth: 2
+    phenotype_depth: 2
+    learning_rate: 0.0003
+    weight_decay: 0.02
+    dropout: 0.5
+    max_epochs: 300
+    patience: 100

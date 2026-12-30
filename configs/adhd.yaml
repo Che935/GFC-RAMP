@@ -1,0 +1,20 @@
+name: ADHD
+roi_count: 116
+fc_file: fc.npy
+metadata_file: metadata.csv
+label_column: label
+id_column: participant_id
+categorical_columns: [site, sex]
+continuous_columns: [age]
+scale_fc_for_rfe: false
+profiles:
+  - name: ADHD
+    features: 500
+    hidden: 128
+    image_depth: 2
+    phenotype_depth: 3
+    learning_rate: 0.0001
+    weight_decay: 0.0005
+    dropout: 0.3
+    max_epochs: 300
+    patience: 100
